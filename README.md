@@ -10,6 +10,7 @@ It is a game created using the Python programming language by a beginner.
 ​Download the project file:
 
 ​git clone https://github.com/ALOSH51/RPS-Game-ASCII.git
+
 ​To access the file:
 
 ​cd RPS-Game-ASCII
