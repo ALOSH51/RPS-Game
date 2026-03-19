@@ -19,4 +19,8 @@ It is a game created using the Python programming language by a beginner.
 
 ​python RPS.py
 
-​It will work for you without any problems.
+​I hope you try the app and give me your feedback, 
+and that you enjoy it. 
+
+![ScreenShot](1773882017928.jpg)
+
