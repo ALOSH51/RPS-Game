@@ -22,5 +22,5 @@ It is a game created using the Python programming language by a beginner.
 ​I hope you try the app and give me your feedback, 
 and that you enjoy it. 
 
-![ScreenShot](1773882017928.jpg)
+![Image](https://github.com/user-attachments/assets/3ce8fa57-7ab1-4e99-bf74-a582bcf92f20)
 
